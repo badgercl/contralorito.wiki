@@ -6,6 +6,9 @@ Familia: [Psittacidae](https://species.wikimedia.org/wiki/Psittacidae)
 
 ## Background
 
+## Sex and Gender
+Although it has never been a direct confirmation on sex and gender, Contralorito dressess in the tipical fashion of the male humans, and his social name in spanish seems to hint to a masculine character construction.
+
 ## Work
 
 ## Family

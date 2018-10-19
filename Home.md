@@ -14,3 +14,8 @@ This is the unofficial wiki for all things Contralorito, despite that, the infor
 
 ## Fan Art
 ### Contralorette
+
+## In popular culture
+### Linguistic elements of Contralorito
+* In German, the formal wording to make a reference to Contralorito is _Das Bundesrechnunghofpapageichen_
+* In Toki Pona, the formal transtiteration for Contralorito is _Kontalolito_

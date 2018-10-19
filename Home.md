@@ -4,7 +4,7 @@ This is the unofficial wiki for all things Contralorito, despite that, the infor
 
 ## Character List
 ### Primary
-* Contralorito
+* [Contralorito](https://github.com/badgercl/contralorito/wiki/Contralorito)
 * Contralorita
 * Johny Johny
 

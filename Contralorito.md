@@ -12,4 +12,4 @@ Although it has never been a direct confirmation on sex and gender, Contralorito
 ## Work
 
 ## Family
-Contralorito's marital status is undetermined. He has two children: [Jonhy Jonhy](https://github.com/badgercl/contralorito/wiki/Jonhyjonhy) and a still unnamed daughter. 
+Contralorito's marital status is undetermined. He seems to be in charge of the protection of two "children": [Jonhy Jonhy](https://github.com/badgercl/contralorito/wiki/Jonhyjonhy) and a still unnamed daughter. 

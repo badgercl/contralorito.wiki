@@ -6,7 +6,7 @@ This is the unofficial wiki for all things Contralorito, despite that, the infor
 ### Primary
 * [Contralorito](https://github.com/badgercl/contralorito/wiki/Contralorito)
 * Contralorita
-* Johny Johny
+* Jonhy Jonhy
 
 ### Secondary
 

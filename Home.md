@@ -5,12 +5,13 @@ This is the unofficial wiki for all things Contralorito, despite that, the infor
 ## Character List
 ### Primary
 * [Contralorito](https://github.com/badgercl/contralorito/wiki/Contralorito)
-* Contralorita
-* Jonhy Jonhy
+* [Contralorita](https://github.com/badgercl/contralorito/wiki/Contralorita)
+* [Jonhy Jonhy](https://github.com/badgercl/contralorito/wiki/Jonhyjonhy)
 
 ### Secondary
 
 ### Obscure/Cameos
+* Bowsette
 
 ## Fan Art
 ### Contralorette

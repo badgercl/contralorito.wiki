@@ -16,6 +16,8 @@ This is the unofficial wiki for all things Contralorito, despite that, the infor
 * [Che Mapache](https://github.com/badgercl/contralorito/wiki/CheMapache)
 * [Trucha](https://github.com/badgercl/contralorito/wiki/Trucha)
 * [Chanchullo](https://github.com/badgercl/contralorito/wiki/Chanchullo)
+* [Lagartuja](https://github.com/badgercl/contralorito/wiki/Lagartuja)
+* [Puduro](https://github.com/badgercl/contralorito/wiki/Puduro)
 
 ### Obscure/Cameos
 * Bowsette

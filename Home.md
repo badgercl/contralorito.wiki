@@ -9,9 +9,9 @@ This is the unofficial wiki for all things Contralorito, despite that, the infor
 * [Jonhy Jonhy](https://github.com/badgercl/contralorito/wiki/Jonhyjonhy)
 
 ### Secondary
-* [Palomo]
-* [Che Mapache]
-* [Trucha]
+* [Palomo](https://github.com/badgercl/contralorito/wiki/Palomo)
+* [Che Mapache](https://github.com/badgercl/contralorito/wiki/CheMapache)
+* [Trucha](https://github.com/badgercl/contralorito/wiki/Trucha)
 
 ### Obscure/Cameos
 * Bowsette

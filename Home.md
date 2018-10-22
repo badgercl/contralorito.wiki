@@ -8,6 +8,7 @@ This is the unofficial wiki for all things Contralorito, despite that, the infor
 * [Contralorita](https://github.com/badgercl/contralorito/wiki/Contralorita)
 * [Jonhy Jonhy](https://github.com/badgercl/contralorito/wiki/Jonhyjonhy)
 * [Contralorito's Older Son](https://github.com/badgercl/contralorito/wiki/UnnamedSon)
+* [Laurita](https://github.com/badgercl/contralorito/wiki/Laurita)
 
 
 ### Secondary

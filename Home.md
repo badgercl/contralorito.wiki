@@ -24,7 +24,7 @@ This is the unofficial wiki for all things Contralorito, despite that, the infor
 * Mojojojo
 * Skeletor
 * Freezer
-* (Contralorita's Dog)[https://github.com/badgercl/contralorito/wiki/ContraloritasDog]
+* [Contralorita's Dog](https://github.com/badgercl/contralorito/wiki/ContraloritasDog)
 
 ## Fan Art
 ### Contralorette

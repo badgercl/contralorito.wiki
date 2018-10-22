@@ -9,9 +9,13 @@ This is the unofficial wiki for all things Contralorito, despite that, the infor
 * [Jonhy Jonhy](https://github.com/badgercl/contralorito/wiki/Jonhyjonhy)
 
 ### Secondary
+* [Palomo]
+* [Che Mapache]
+* [Trucha]
 
 ### Obscure/Cameos
 * Bowsette
+* Delfina Guzmán
 
 ## Fan Art
 ### Contralorette

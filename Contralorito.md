@@ -39,6 +39,8 @@ Contralorito's marital status is undetermined. He seems to be in charge of the p
 
 [Contralorito against crappy work](https://twitter.com/Contraloriacl/status/1010270302243381248)
 
+[Buying Chocapoc](https://twitter.com/Contraloriacl/status/1007033173161766913)
+
 
 
 ## Fan Art

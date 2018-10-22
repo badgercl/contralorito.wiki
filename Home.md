@@ -7,6 +7,8 @@ This is the unofficial wiki for all things Contralorito, despite that, the infor
 * [Contralorito](https://github.com/badgercl/contralorito/wiki/Contralorito)
 * [Contralorita](https://github.com/badgercl/contralorito/wiki/Contralorita)
 * [Jonhy Jonhy](https://github.com/badgercl/contralorito/wiki/Jonhyjonhy)
+* [Contralorito's Older Son](https://github.com/badgercl/contralorito/wiki/UnnamedSon)
+
 
 ### Secondary
 * [Palomo](https://github.com/badgercl/contralorito/wiki/Palomo)
@@ -16,6 +18,12 @@ This is the unofficial wiki for all things Contralorito, despite that, the infor
 ### Obscure/Cameos
 * Bowsette
 * Delfina Guzmán
+* Stephany
+* Sportacus
+* [Juan Palomo](https://github.com/badgercl/contralorito/wiki/JuanPalomo)
+* Mojojojo
+* Skeletor
+* Freezer
 
 ## Fan Art
 ### Contralorette

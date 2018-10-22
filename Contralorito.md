@@ -12,7 +12,7 @@ Although it has never been a direct confirmation on sex and gender, Contralorito
 ## Work
 
 ## Family
-Contralorito's marital status is undetermined. He seems to be in charge of the protection of three "children": [Jonhy Jonhy](https://github.com/badgercl/contralorito/wiki/Jonhyjonhy), an unnamed son, and [Laurita](https://github.com/badgercl/contralorito/wiki/Laurita) 
+Contralorito's marital status is undetermined. He seems to be in charge of the protection of three "children": [Jonhy Jonhy](https://github.com/badgercl/contralorito/wiki/Jonhyjonhy), an [unnamed son](https://github.com/badgercl/contralorito/wiki/UnnamedSon), and [Laurita](https://github.com/badgercl/contralorito/wiki/Laurita) 
 
 ## Twitter Appearances
 [Chile's National No Car Day](https://twitter.com/Contraloriacl/status/1045705918158184448)
